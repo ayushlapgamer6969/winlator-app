@@ -4,6 +4,10 @@ android {
     namespace 'com.winlator'
     compileSdk 35
 
+    buildFeatures {
+        buildConfig true
+    }
+
     defaultConfig {
         applicationId 'com.alpgamer.console'
         minSdkVersion 26
