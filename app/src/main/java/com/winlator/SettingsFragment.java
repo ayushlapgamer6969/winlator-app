@@ -174,6 +174,9 @@ public class SettingsFragment extends Fragment {
         final CheckBox cbSaveMemOnRunFromSteam = view.findViewById(R.id.CBSaveMemOnRunFromSteam);
         cbSaveMemOnRunFromSteam.setChecked(preferences.getBoolean("save_mem_on_run_from_steam", true));
 
+        final CheckBox cbShowAllLegacyDrivers = view.findViewById(R.id.CBShowAllLegacyDrivers);
+        cbShowAllLegacyDrivers.setChecked(preferences.getBoolean("show_all_legacy_drivers", false));
+
         final CheckBox cbEnableWineDebug = view.findViewById(R.id.CBEnableWineDebug);
         cbEnableWineDebug.setChecked(preferences.getBoolean("enable_wine_debug", false));
 
@@ -240,6 +243,7 @@ public class SettingsFragment extends Fragment {
             editor.putBoolean("enable_background_protection", cbEnableBackgroundProtection.isChecked());
             editor.putBoolean("enable_background_wakelock", cbEnableBackgroundWakelock.isChecked());
             editor.putBoolean("save_mem_on_run_from_steam", cbSaveMemOnRunFromSteam.isChecked());
+            editor.putBoolean("show_all_legacy_drivers", cbShowAllLegacyDrivers.isChecked());
             putGamepadPlayerConfigs(view, editor);
 
             GamepadHandler.GamepadModel gamepadModel = (GamepadHandler.GamepadModel)sGamepadModel.getAdapter().getItem(sGamepadModel.getSelectedItemPosition());

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Winlator</string>
+    <string name="app_name">ALP Console</string>
+    <string name="game_cover">Game cover</string>
+    <string name="game_banner">Game banner</string>
+    <string name="unable_to_import_game_art">Unable to import game artwork</string>
+    <string name="show_all_legacy_drivers">Show All / Legacy Drivers</string>
     <string name="run">Run</string>
     <string name="edit">Edit</string>
     <string name="remove">Remove</string>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/BootRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/alp_boot_background"
+    android:keepScreenOn="true">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="24dp"
+        android:text="ALP CONSOLE"
+        android:textColor="@color/alp_silver"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.18" />
+
+    <LinearLayout
+        android:id="@+id/BootContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/alp_profile_avatar"
+            android:gravity="center"
+            android:text="AG"
+            android:textColor="@color/alp_white"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome,"
+            android:textColor="@color/alp_silver"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="ALP GAMER"
+            android:textColor="@color/alp_white"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            android:shadowColor="@color/alp_electric_blue"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="16" />
+
+        <ProgressBar
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginTop="18dp"
+            android:indeterminateTint="@color/alp_electric_blue" />
+
+        <ProgressBar
+            android:id="@+id/BootProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="240dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="12dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="@color/alp_electric_blue"
+            android:progressBackgroundTint="#26FFFFFF" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/BootTicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="28dp"
+        android:text="Initializing ALP Console Environment..."
+        android:textColor="@color/alp_silver"
+        android:textSize="13sp" />
+</FrameLayout>

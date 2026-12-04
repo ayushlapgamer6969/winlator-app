@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <style name="ALPBootTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/alp_midnight</item>
+        <item name="android:colorBackground">@color/alp_midnight</item>
+        <item name="android:navigationBarColor">@color/alp_midnight</item>
+        <item name="android:statusBarColor">@color/alp_midnight</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
     <style name="AppThemeBase" parent="@style/Theme.AppCompat.Light.NoActionBar">
         <item name="tabSelectedTextColor">?attr/colorPrimaryText</item>
         <item name="tabTextColor">?attr/colorSecondaryText</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alp_midnight">#060913</color>
+    <color name="alp_accent_dark">#0C1A3A</color>
+    <color name="alp_cobalt">#0070D1</color>
+    <color name="alp_electric_blue">#00A8FF</color>
+    <color name="alp_focus_glow">#4CC9FF</color>
+    <color name="alp_white">#FFFFFF</color>
+    <color name="alp_silver">#A7B4C9</color>
+    <color name="alp_glass">#26FFFFFF</color>
+</resources>

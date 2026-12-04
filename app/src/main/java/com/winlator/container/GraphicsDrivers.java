@@ -1,6 +1,9 @@
 package com.winlator.container;
 
 import android.content.Context;
+import android.content.SharedPreferences;
+
+import androidx.preference.PreferenceManager;
 
 import com.winlator.core.GPUHelper;
 import com.winlator.core.KeyValueSet;
@@ -34,13 +37,25 @@ public abstract class GraphicsDrivers {
     }
 
     public static String[] getItems(String apiName) {
+        return getItems(apiName, true);
+    }
+
+    public static String[] getItems(String apiName, boolean showAllDrivers) {
         if (apiName.equalsIgnoreCase("VULKAN")) {
             return new String[]{getName(TURNIP), getName(VORTEK)};
         }
         else if (apiName.equalsIgnoreCase("OPENGL")) {
-            return new String[]{getName(ZINK), getName(VIRGL), getName(GLADIO)};
+            return showAllDrivers
+                ? new String[]{getName(ZINK), getName(VIRGL), getName(GLADIO)}
+                : new String[]{getName(ZINK), getName(GLADIO)};
         }
         else return new String[0];
+    }
+
+    public static String[] getItems(Context context, String apiName) {
+        SharedPreferences preferences = PreferenceManager.getDefaultSharedPreferences(context);
+        boolean showAllDrivers = preferences.getBoolean("show_all_legacy_drivers", false);
+        return getItems(apiName, showAllDrivers);
     }
 
     public static String[] parseIdentifiers(String graphicsDriver) {
